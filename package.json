@@ -1,0 +1,38 @@
+{
+  "name": "quantum-data-scrubber",
+  "version": "1.0.0",
+  "description": "Hyper-Efficient Deletion Utility - A 3D quantum accelerator simulation for data scrubbing",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8080",
+    "serve": "python -m http.server 8080"
+  },
+  "keywords": [
+    "3d",
+    "webgl",
+    "threejs",
+    "quantum",
+    "data-scrubber",
+    "visualization",
+    "interactive",
+    "audio",
+    "tonejs"
+  ],
+  "author": "Windsurf Engineering Team",
+  "license": "MIT",
+  "dependencies": {
+    "three": "^0.128.0",
+    "tone": "^14.8.49"
+  },
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/windsurf/quantum-data-scrubber.git"
+  },
+  "bugs": {
+    "url": "https://github.com/windsurf/quantum-data-scrubber/issues"
+  },
+  "homepage": "https://github.com/windsurf/quantum-data-scrubber#readme"
+}

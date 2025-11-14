@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quantum Data Scrubber - Hyper-Efficient Deletion Utility</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div id="container">
+        <canvas id="canvas"></canvas>
+        
+        <!-- HUD Overlay -->
+        <div id="hud">
+            <div class="hud-panel hud-top-left">
+                <div>Energy Saturation</div>
+                <div class="energy-bar">
+                    <div class="energy-fill" id="energyFill"></div>
+                </div>
+                <div>Status: <span class="status-value" id="energyStatus">STANDBY</span></div>
+            </div>
+            
+            <div class="hud-panel hud-top-right">
+                <div>Data Integrity</div>
+                <div>Target: <span class="status-value" id="dataIntegrity">100%</span></div>
+                <div>Quantum State: <span class="status-value" id="quantumState">STABLE</span></div>
+            </div>
+            
+            <div class="hud-panel hud-bottom-center">
+                <div class="danger" id="warningText">QUANTUM ACCELERATOR READY</div>
+            </div>
+        </div>
+
+        <!-- Instructions -->
+        <div class="instructions">
+            <div>DRAG DATA OBJECTS INTO THE SCRUBBING FIELD</div>
+            <div>SCROLL TO CONTROL ENERGY SATURATION</div>
+            <div>SCROLL DOWN TO INITIATE IRREVERSIBLE DELETION</div>
+        </div>
+
+        <!-- Loading Screen -->
+        <div id="loading">
+            <div class="loading-text">Initializing Quantum Accelerator</div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- Tone.js for audio -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+    
+    <script src="js/quantum-scrubber.js"></script>
+</body>
+</html>
